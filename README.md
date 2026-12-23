@@ -31,7 +31,7 @@ The dashboard helps users explore AI market trends and understand how different 
 
 ## Dashboard Preview
 
-![AI Industry Intelligence Dashboard](screenshots/dashboard.png)
+![AI Industry Intelligence Dashboard](screenshots/dashboard.pdf)
 
 ## Project File
 
